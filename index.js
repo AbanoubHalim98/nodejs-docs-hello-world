@@ -55,7 +55,11 @@ const router = express.Router();
 
 // Hello World for index page
 app.get('/', function (req, res) {
-       return res.send("Welcome to Abanoub's Azure Demo!");
+    return res.send(`
+        <h1 style="color: green; font-family: Arial; font-size: 36px;">
+            Azure App Service Deployment Successful!
+        </h1>
+    `);
 })
 
 app.get('/api', function (req, res) {
