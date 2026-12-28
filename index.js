@@ -56,8 +56,8 @@ const router = express.Router();
 // Hello World for index page
 app.get('/', function (req, res) {
     return res.send(`
-        <h1 style="color: green; font-family: Arial; font-size: 36px;">
-            Azure App Service Deployment Successful!
+        <h1 style="color: blue; font-family: Arial; font-size: 36px;">
+            Wekcome to Khazakhstan!
         </h1>
     `);
 })
